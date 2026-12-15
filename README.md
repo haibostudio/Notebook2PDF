@@ -51,7 +51,19 @@ Keep the `_internal` folder alongside `Notebook2PDF.exe`.
 
 ## Licensing
 
-Notebook2PDF is proprietary freeware developed by Haibo Studio. The application source code is not publicly distributed. Third-party components are subject to their respective licenses. Refer to the licensing materials accompanying the official distribution.
+Notebook2PDF is proprietary freeware developed by Haibo Studio.
+
+The application is available for use under the terms of the
+[Notebook2PDF Freeware License](LICENSE.txt).
+
+Third-party components remain subject to their respective licenses.
+See the [Third-Party Notices](THIRD_PARTY_NOTICES.txt) for additional
+information.
+
+The Notebook2PDF Freeware License does not restrict rights granted
+under applicable third-party licenses.
+
+The proprietary application source code is not publicly distributed.
 
 ## About Haibo Studio
 
