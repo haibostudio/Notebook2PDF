@@ -15,6 +15,16 @@ Version 1.0.0 · Windows 11 (64-bit) · Portable freeware
 - Convert notebooks locally without an internet connection during normal conversion.
 - Use the application without a separate Python installation.
 
+## Screenshots
+
+### Application interface
+
+![Notebook2PDF application interface](screenshots/main-window.png)
+
+### Conversion example
+
+![Example notebook and generated PDF](screenshots/conversion-example.png)
+
 ## System requirements
 
 | Component | Requirement |
